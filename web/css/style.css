@@ -1,0 +1,97 @@
+/*
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/CascadeStyleSheet.css to edit this template
+*/
+/* 
+    Created on : Nov 18, 2025, 5:20:41 AM
+    Author     : Hype GLK
+*/
+
+/* style.css - Simpan di folder css */
+
+/* Global Styles */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f8f9fa;
+    margin: 0;
+    padding: 20px;
+}
+
+/* Card Styles untuk tugas */
+.task-card {
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    transition: transform 0.2s;
+    margin-bottom: 15px;
+}
+
+.task-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+}
+
+/* Status Colors */
+.status-pending {
+    border-left: 4px solid #ffc107;
+}
+
+.status-completed {
+    border-left: 4px solid #28a745;
+    opacity: 0.8;
+}
+
+.status-urgent {
+    border-left: 4px solid #dc3545;
+}
+
+/* Button Styles */
+.btn-custom {
+    border-radius: 20px;
+    padding: 8px 20px;
+}
+
+/* Header Styles */
+.app-header {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 2rem 0;
+    margin-bottom: 2rem;
+    border-radius: 10px;
+}
+
+/* Form Styles */
+.form-container {
+    background: white;
+    border-radius: 10px;
+    padding: 2rem;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+/* Custom DateTime Picker Styles */
+.flatpickr-calendar {
+    border-radius: 10px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    border: none;
+}
+
+.flatpickr-day.today {
+    border-color: #667eea;
+}
+
+.flatpickr-day.selected, 
+.flatpickr-day.selected:hover {
+    background: #667eea;
+    border-color: #667eea;
+}
+
+.flatpickr-time input:hover,
+.flatpickr-time .flatpickr-am-pm:hover,
+.flatpickr-time input:focus,
+.flatpickr-time .flatpickr-am-pm:focus {
+    background: #f8f9fa;
+    color: #667eea;
+}
+
+.numInputWrapper:hover {
+    background: #f8f9fa;
+}
